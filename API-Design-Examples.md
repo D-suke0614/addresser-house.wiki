@@ -5,7 +5,8 @@
  - POST // GET, POST, DELETE, PUT
 
 ## Path
- - `https://addresser-house.co.jp/${serviceName}/${functionName}` // 可能なら${serviceName}/${functionName}以外は固定にしたい
+ - `https://addresser-house.co.jp/${serviceName}/${functionName}` <br />
+  // 可能なら${serviceName}/${functionName}以外は固定にしたい
 
 ## Request
 ```
@@ -19,7 +20,9 @@
 ```
 
 ## Response
+```
 {
   // 必要に応じたデータを返却する
   registPostalId: 123456789,
 }
+```
